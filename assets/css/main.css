@@ -1,0 +1,98 @@
+/* Palette: blues from the owner's Guake "Wryan" theme, toned down for a dark page. */
+:root {
+  --bg: #161618;       /* main pane, soft near-black */
+  --side: #101010;     /* sidebar + header */
+  --bar: #6f88a8;      /* dusty blue: borders, current tree item */
+  --bar-text: #111113;
+  --text: #b4b4ae;     /* body text */
+  --dim: #6f6f78;      /* dates, tree lines, command */
+  --file: #8a8a92;     /* tree file names */
+  --accent: #8eb0cc;   /* light blue: links, hover */
+  --path: #829dbf;     /* blue: dirs, paths, post titles */
+  --user: #6aa29f;     /* teal: rrr@lab */
+  --rule: #2a2a30;
+  --term: "Ubuntu Sans Mono", monospace;
+  --prose: "Nunito", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--term); font-size: 20px; line-height: 1.35;
+  display: grid; grid-template-rows: auto 1fr; grid-template-columns: 320px 1fr;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.dim { color: var(--dim); }
+.txt { color: var(--text); }
+.u { color: var(--user); font-weight: 700; }
+.p { color: var(--path); font-weight: 700; }
+
+/* header: border only, prompt + command, GitHub on the right */
+header {
+  grid-column: 1 / -1; background: var(--side); border-bottom: 2px solid var(--bar);
+  padding: 8px 20px; display: flex; align-items: center; gap: 6px; min-width: 0;
+}
+header .home { font-size: 1.35em; font-weight: 700; }
+header .home:hover { text-decoration: none; }
+header .hcmd { font-size: 1.1em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+header .gh { margin-left: auto; padding-left: 16px; color: var(--dim); display: flex; align-items: center; gap: 8px; font-size: .9em; }
+header .gh:hover { color: var(--accent); text-decoration: none; }
+header .gh svg { width: 22px; height: 22px; fill: currentColor; }
+
+/* tree sidebar */
+nav { background: var(--side); border-right: 2px solid var(--bar); padding: 16px 14px; overflow-y: auto; font-size: .95em; }
+nav .l { white-space: pre; }
+nav .t { color: var(--dim); }
+nav a { color: var(--file); }
+nav a:hover { color: var(--accent); }
+nav a.d { color: var(--path); font-weight: 700; }
+nav a.cur { background: var(--bar); color: var(--bar-text); padding: 0 4px; text-decoration: none; }
+
+main { padding: 20px 32px; overflow-y: auto; }
+
+/* ls listing */
+.ls { margin: 8px 0 20px; }
+.ls .e { margin-bottom: 22px; }
+.ls .e a { font-family: var(--prose); font-size: 1.02em; font-weight: 700; color: var(--path); }
+.ls .e a:hover { color: var(--accent); }
+.ls .e .m { color: var(--dim); font-size: .85em; margin-top: 2px; }
+
+/* post */
+article { font-family: var(--prose); font-size: 21px; line-height: 1.65; max-width: 44em; }
+article h2 { font-family: var(--term); font-size: 1.3em; color: var(--text); margin: 0 0 4px; line-height: 1.2; }
+article .meta { font-family: var(--term); color: var(--dim); font-size: .9em; margin-bottom: 12px; }
+article h3, article h4 { font-family: var(--term); color: var(--path); margin: 1.6em 0 .4em; line-height: 1.25; }
+article a { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+article a:hover { text-decoration-color: var(--accent); }
+article img { max-width: 100%; height: auto; border-radius: 4px; }
+article blockquote { margin: 1em 0; padding: 0 16px; border-left: 3px solid var(--rule); color: var(--file); }
+article hr { border: 0; border-top: 1px dashed var(--rule); margin: 2em 0; }
+article table { border-collapse: collapse; font-size: .9em; }
+article th, article td { border: 1px solid var(--rule); padding: 4px 10px; }
+article code, article pre { font-family: var(--term); font-size: .9em; }
+article :not(pre) > code { background: var(--side); padding: 1px 5px; border-radius: 3px; }
+article pre { background: var(--side) !important; border-left: 3px solid var(--bar); padding: 12px 16px; line-height: 1.5; overflow-x: auto; }
+
+/* plain text pages (about.txt) */
+.txt-file { white-space: normal; max-width: 44em; }
+.txt-file p { margin: 0 0 1em; }
+
+/* code highlighting (Hugo chroma classes), same blues */
+.chroma { color: var(--text); }
+.chroma .c, .chroma .c1, .chroma .cm, .chroma .cp, .chroma .cs, .chroma .ch { color: var(--dim); font-style: italic; }
+.chroma .k, .chroma .kd, .chroma .kn, .chroma .kr, .chroma .kc, .chroma .kt, .chroma .nb { color: var(--path); }
+.chroma .s, .chroma .s1, .chroma .s2, .chroma .sb, .chroma .sc, .chroma .se, .chroma .sh, .chroma .si, .chroma .sx { color: var(--user); }
+.chroma .m, .chroma .mi, .chroma .mf, .chroma .mh, .chroma .mo, .chroma .il { color: var(--accent); }
+.chroma .nf, .chroma .fm { color: #c8c8c2; }
+.chroma .gd { color: #b07a7a; } .chroma .gi { color: var(--user); }
+
+@media (max-width: 700px) {
+  body { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr; font-size: 18px; }
+  nav { border-right: 0; border-bottom: 2px solid var(--bar); max-height: 35vh; }
+  main { padding: 16px; }
+  header .home { font-size: 1.15em; }
+  header .hcmd { font-size: .95em; }
+  header .gh span, header .gh { font-size: 0; } header .gh svg { width: 24px; height: 24px; }
+}

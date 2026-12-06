@@ -1,0 +1,4 @@
+{{ define "main" }}
+{{- $posts := where site.RegularPages "Section" "ne" "" }}
+{{ partial "ls.html" (dict "pages" $posts.ByDate.Reverse "withDir" true) }}
+{{ end }}

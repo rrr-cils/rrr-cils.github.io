@@ -1,0 +1,3 @@
+{{ define "main" }}
+{{ partial "ls.html" (dict "pages" .RegularPages.ByDate.Reverse "withDir" false) }}
+{{ end }}

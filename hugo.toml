@@ -1,0 +1,20 @@
+baseURL = "https://rrr-cils.github.io/"   # change when the custom domain is set up
+languageCode = "en"
+title = "rrr@lab"
+enableRobotsTXT = true
+
+[params]
+  github = "https://github.com/rrr-cils"
+  user = "rrr@lab"
+
+[markup.highlight]
+  noClasses = false        # colors come from assets/css/main.css (chroma section)
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss"]
+
+[taxonomies]               # no tags/categories; the directory is the category

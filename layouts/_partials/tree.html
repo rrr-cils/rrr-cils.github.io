@@ -1,0 +1,20 @@
+{{- /* `tree`-style sidebar: top-level pages (about.txt), then each section with its posts, newest first. */ -}}
+{{- $cur := . -}}
+{{- $top := where site.RegularPages "Section" "" -}}
+{{- $secs := sort site.Sections "Section" -}}
+{{- $n := add (len $top) (len $secs) -}}
+{{- $i := 0 -}}
+<div class="l"><a href="{{ "/" | relURL }}" class="d{{ if .IsHome }} cur{{ end }}">~/</a></div>
+{{- range $top }}
+  {{- $i = add $i 1 }}
+<div class="l"><span class="t">{{ if eq $i $n }}└── {{ else }}├── {{ end }}</span><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $cur.RelPermalink }} class="cur"{{ end }}>{{ partial "fname.html" . }}</a></div>
+{{- end }}
+{{- range $secs }}
+  {{- $i = add $i 1 }}
+  {{- $last := eq $i $n }}
+<div class="l"><span class="t">{{ if $last }}└── {{ else }}├── {{ end }}</span><a href="{{ .RelPermalink }}" class="d{{ if eq .RelPermalink $cur.RelPermalink }} cur{{ end }}">{{ .Section }}/</a></div>
+  {{- $ps := .RegularPages.ByDate.Reverse }}
+  {{- range $j, $p := $ps }}
+<div class="l"><span class="t">{{ if $last }}&nbsp;&nbsp;&nbsp;&nbsp;{{ else }}│&nbsp;&nbsp;&nbsp;{{ end }}{{ if eq (add $j 1) (len $ps) }}└── {{ else }}├── {{ end }}</span><a href="{{ $p.RelPermalink }}"{{ if eq $p.RelPermalink $cur.RelPermalink }} class="cur"{{ end }}>{{ partial "fname.html" $p }}</a></div>
+  {{- end }}
+{{- end }}

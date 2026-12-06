@@ -1,0 +1,4 @@
+{{- /* Name shown in the tree and in "cat <name>": front matter tree_name, else <file or bundle name>.md */ -}}
+{{- $n := .Params.tree_name -}}
+{{- if not $n }}{{ with .File }}{{ $n = printf "%s.md" .ContentBaseName }}{{ end }}{{ end -}}
+{{- return $n -}}

@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- if .Section }}
+<article>
+<h2>{{ .Title }}</h2>
+<div class="meta">{{ .Date.Format "2006-01-02" }}{{ if .Lastmod.After (.Date.AddDate 0 0 1) }} · updated {{ .Lastmod.Format "2006-01-02" }}{{ end }} · ~/{{ .Section }}/</div>
+{{ .Content }}
+</article>
+{{- else }}
+<div class="txt-file">{{ .Content }}</div>
+{{- end }}
+{{ end }}

@@ -1,0 +1,8 @@
+{{- /* Two-line listing: title, then dim date (· dir/ when listing across sections). Args: pages, withDir */ -}}
+<div class="ls">
+{{- range .pages }}
+<div class="e"><a href="{{ .RelPermalink }}">{{ .Title }}</a><div class="m">{{ .Date.Format "2006-01-02" }}{{ if $.withDir }} · {{ .Section }}/{{ end }}</div></div>
+{{- else }}
+<p class="dim">(empty)</p>
+{{- end }}
+</div>
