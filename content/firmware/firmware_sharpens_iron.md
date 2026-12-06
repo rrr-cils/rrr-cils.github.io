@@ -1,6 +1,6 @@
 ---
-title: "Firmware_sharpens_iron"
-date: 2026-12-06T18:11:43-04:00
+title: "Firmware Sharpens Iron"
+date: 2026-11-01
 draft: false
 description: "Turning a soldering iron into a mass storage device"
 ---
@@ -17,7 +17,7 @@ Being that we were all on github, in a discussion about open source firmware, it
 
 Long story short, it turns out to be a modified version of the mass storage device example in the [chip manufacturer's SDK](https://nsing.com.sg/product/General/cortexm4/N32L403/). PanKleszcz turned the iron into a tiny Mass Storage Device as a convenient interface for reading that device's memory. Neat.
 
-Feeling festive, and not feeling like a software dev (I'm not) my next move was to vibe code a halloween-themed version of this Mass Storage Iron based on the SDK code:
+Feeling festive (it was just after halloween), and not feeling like a software dev (I'm not) my next move was to vibe code a spooky version of this Mass Storage Iron based on the SDK code:
 
 ![scaredy cat](/images/iron-spooky-cat.jpg)
 ![scaredy cat gif](/images/iron-cat.gif)
