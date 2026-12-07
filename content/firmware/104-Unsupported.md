@@ -17,8 +17,6 @@ Hmm...
 
 A bit of googling, and the path was clear, so I set out to make this hardware swap more supported. Having just learned that reverse engineering software was even a thing at all, my attempts to add this support (i.e., find the right branch to flip) were unsuccessful. I carried on with at least one cooperative laptop, and the details of the failed operation were lost to time.
 
-...
-
 Many years later, an Atten ST-862D arrives in the mail...an essential piece of kit for the aspiring hardware hacker, as I understand it. I instantly knew what my hello hot air and [gecko](/firmware/xgecko76/) world would look like:
 
 
