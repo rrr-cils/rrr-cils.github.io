@@ -5,7 +5,7 @@ draft: false
 description: "104-Unsupported wireless network device detected."
 ---
 
-After deciding to re-roll another career, I started studying basic computer stuff aiming at working my way up some IT ladder perhaps. In the course of my studies, I became incredibly fascinated with the whole security angle to all of this.
+Some time ago, I made a career pivot and started studying computer stuff at a community college aiming at working my way up some IT ladder perhaps. In the course of my studies, I became incredibly fascinated with the whole security angle to all of this.
 
 Drawn in by the shiny 'hacking' of things idea (which I had not tinkered with since sending AIM messages with huge font sizes was a thing...and if you know what I'm talking about then...I hope you joined my geocities webring), I started digging into and acquiring all kinds of tools and PDFs to steer in a pentesting type of direction. 
 
