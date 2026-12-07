@@ -1,7 +1,7 @@
 ---
 title: "104 Unsupported"
-date: 2026-12-06T21:06:44-04:00
-draft: true
+date: 2026-11-15
+draft: false
 description: "104-Unsupported wireless network device detected."
 ---
 
