@@ -5,7 +5,7 @@ draft: false
 description: "CTF and textbook labs setup"
 ---
 
-I've been working my way through the [The Hardware Hacking Handbook](https://nostarch.com/hardwarehacking). Another excllent book from no starch press.
+I've been working my way through the [The Hardware Hacking Handbook](https://nostarch.com/hardwarehacking). Another excellent book from no starch press.
 
 It was a rough start for someone new to the hardware/electronics world, but it's 2026 and every book now comes with an interactive personal tutor and so when I read, I also start up a claude code session that follows along so I can ask questions ("on pg 123...it looks like the figure shows x but I thought the book just explained that y..."). It is excellent at this.
 
