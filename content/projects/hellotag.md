@@ -9,7 +9,7 @@ At the beginning of this year, I moved and as part of that I bought an AirTag to
 
 I have an AirTag and a desire to tinker with/RE hardware.
 
-In the course of studying voltage fault injections and hardware hacking in general, I came across a youtube video that talked about doing exactly that on [AirTags](https://youtu.be/_E0PWQvW-14). Neat...but it's from 2021, so I'm sure that the AirTag that I purchased in 2026 is...
+In the course of studying voltage fault injections and hardware hacking in general, I came across a youtube video that talked about doing exactly that on [AirTags](https://youtu.be/_E0PWQvW-14). Neat...but it's from 2021, so I'm sure that the AirTag that I purchased in 2026 is newer than the A2187 version everyone was talking about...
 
 
 ![a2187](/images/a2187.jpg)

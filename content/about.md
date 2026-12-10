@@ -1,8 +1,8 @@
 ---
-title: "About"
+title: "about"
 date: 2026-12-06
 ---
 
 hello hardware world
 
-on this site, I document the various things I tinker with/do/learn as I finally explore beyond the familiar, comfortable bounds of software RE
+On this site, I write about the various things I tinker with/do/learn as I explore hardware hacking and electronic
