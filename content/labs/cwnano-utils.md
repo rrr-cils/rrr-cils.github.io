@@ -26,6 +26,8 @@ However, to arrive that that non-success state...I had to learn a lot. I'll atte
 | 7 | VCC | JP2-2 | MEAS | Power trace captures |
 | 9 | XTAL1 | 6 | HS2 | Give the 328p a clock |
 
+![go to bread](/images/phone-bench-setup.jpg)
+
 I ran this all at 3.3V and 150mA and also added a 10kΩ pull-up resistor on the 328p's RESET pin to keep things stable.
 
 ```

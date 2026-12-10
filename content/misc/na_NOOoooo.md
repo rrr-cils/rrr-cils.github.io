@@ -15,6 +15,4 @@ A few slices from a utility knife, some bent header pins, and the targetboardect
 
 ![nah, no target](/images/na_no_target.jpg)
 
-My beloved ChipWhisperer-Nano instantly felt better and we went back to attacking the 328p:
-
-![go to bread](/images/phone-bench-setup.jpg)
+My beloved ChipWhisperer-Nano instantly felt better and we went back to attacking the 328p.
