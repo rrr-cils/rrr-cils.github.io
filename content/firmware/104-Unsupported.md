@@ -1,5 +1,5 @@
 ---
-title: "104 Unsupported"
+title: "104 Unsupported - settling a 2009 flash chip allowlist grudge"
 date: 2026-11-15
 draft: false
 description: "104-Unsupported wireless network device detected."

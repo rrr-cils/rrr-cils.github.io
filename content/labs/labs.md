@@ -1,5 +1,5 @@
 ---
-title: "Labs"
+title: "Solving RHme2 Hardware CTF challenges...10 years late"
 date: 2026-12-07T13:22:17-04:00
 draft: false
 description: "CTF and textbook labs setup"

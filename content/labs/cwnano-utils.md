@@ -1,5 +1,5 @@
 ---
-title: "cwnano utils...for Voltage Fault Injection and Side Channel Analysis Rhme2 challenges"
+title: "cwnano utils...for Voltage Fault Injection and Side Channel Analysis (on Rhme2 challenges)"
 date: 2026-12-08T15:45:04-04:00
 draft: false
 description: "A toolkit for solving Rhme2 fault injection and side channel analysis challenges"

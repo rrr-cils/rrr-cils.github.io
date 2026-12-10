@@ -1,5 +1,5 @@
 ---
-title: "XGecko76"
+title: "XGecko76 - improving the XGecu firmware"
 date: 2026-11-11
 draft: false
 description: "How to train your gecko"

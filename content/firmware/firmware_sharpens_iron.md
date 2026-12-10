@@ -1,5 +1,5 @@
 ---
-title: "Firmware Sharpens Iron"
+title: "Firmware Sharpens Iron - Mass Storage Soldering Iron"
 date: 2026-11-01
 draft: false
 description: "Turning a soldering iron into a mass storage device"
