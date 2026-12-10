@@ -1,5 +1,5 @@
 ---
-title: "hello air tag"
+title: "hello air tag world - taking a look inside"
 date: 2026-12-09T18:53:43-04:00
 draft: false
 description: "Disassembly, hardware edition"
