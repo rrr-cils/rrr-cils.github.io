@@ -15,10 +15,27 @@
 {{- with .OutputFormats.Get "rss" }}
 <link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">
 {{- end }}
+<script>try{var w=localStorage.getItem('navW');if(w)document.documentElement.style.setProperty('--nav-w',w+'px')}catch(e){}</script>
 </head>
 <body>
 {{ partial "header.html" . }}
 <nav>{{ partial "tree.html" . }}</nav>
+<div class="split" title="drag to resize, double-click to reset"></div>
 <main>{{ block "main" . }}{{ end }}</main>
+<script>
+(function(){
+  var h=document.querySelector('.split'),r=document.documentElement;
+  function set(w){w=Math.round(Math.max(180,Math.min(w,innerWidth*0.7)));r.style.setProperty('--nav-w',w+'px');return w}
+  h.addEventListener('pointerdown',function(e){
+    h.setPointerCapture(e.pointerId);h.classList.add('drag');document.body.classList.add('resizing');
+    function mv(e){set(e.clientX)}
+    function up(e){h.removeEventListener('pointermove',mv);h.removeEventListener('pointerup',up);
+      h.classList.remove('drag');document.body.classList.remove('resizing');
+      try{localStorage.setItem('navW',set(e.clientX))}catch(_){}}
+    h.addEventListener('pointermove',mv);h.addEventListener('pointerup',up);
+  });
+  h.addEventListener('dblclick',function(){r.style.removeProperty('--nav-w');try{localStorage.removeItem('navW')}catch(_){}});
+})();
+</script>
 </body>
 </html>

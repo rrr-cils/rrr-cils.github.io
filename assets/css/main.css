@@ -20,7 +20,7 @@ html, body { margin: 0; height: 100%; }
 body {
   background: var(--bg); color: var(--text);
   font-family: var(--term); font-size: 20px; line-height: 1.35;
-  display: grid; grid-template-rows: auto 1fr; grid-template-columns: 320px 1fr;
+  display: grid; grid-template-rows: auto 1fr; grid-template-columns: var(--nav-w, 480px) 4px 1fr;
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -42,13 +42,17 @@ header .gh:hover { color: var(--accent); text-decoration: none; }
 header .gh svg { width: 22px; height: 22px; fill: currentColor; }
 
 /* tree sidebar */
-nav { background: var(--side); border-right: 2px solid var(--bar); padding: 16px 14px; overflow-y: auto; font-size: .95em; }
+nav { background: var(--side); padding: 16px 14px; overflow-y: auto; font-size: .95em; }
 nav .l { white-space: pre; }
 nav .t { color: var(--dim); }
 nav a { color: var(--file); }
 nav a:hover { color: var(--accent); }
 nav a.d { color: var(--path); font-weight: 700; }
 nav a.cur { background: var(--bar); color: var(--bar-text); padding: 0 4px; text-decoration: none; }
+
+.split { background: var(--bar); cursor: col-resize; touch-action: none; }
+.split:hover, .split.drag { background: var(--accent); }
+body.resizing { user-select: none; cursor: col-resize; }
 
 main { padding: 20px 32px; overflow-y: auto; }
 
@@ -91,7 +95,8 @@ article pre { background: var(--side) !important; border-left: 3px solid var(--b
 
 @media (max-width: 700px) {
   body { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr; font-size: 18px; }
-  nav { border-right: 0; border-bottom: 2px solid var(--bar); max-height: 35vh; }
+  .split { display: none; }
+  nav { border-bottom: 2px solid var(--bar); max-height: 35vh; }
   main { padding: 16px; }
   header .home { font-size: 1.15em; }
   header .hcmd { font-size: .95em; }
