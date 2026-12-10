@@ -16,7 +16,7 @@ In the course of studying voltage fault injections and hardware hacking in gener
 
 Interesting!
 
-It was surprisingly difficult to open up and remove the PCB, but thanks to stacksmashing's cautionary tales about how fragile these things were, I was very careful and through the power of microscopy, an ifixit toolkit with lots of goodies, a utility knife, and google, I found a way.
+It was surprisingly difficult to open up and remove the PCB, but thanks to the cautionary tales in the aforementioned video about how fragile these things were, I was very careful and through the power of microscopy, some tools, and google, I found a way.
 
 It was neat to see the various approaches people took, and I ended up doing my own version. I gained an appreciation for this early phase of the process as a reverse engineering task itself. It involves tool use, knowledge, working with incomplete information, educated guessing, formulating hypotheses, exercising creativity, problem solving, and achieving some definite successful end state after much pain and stubborness. I guess sometimes it could be just a few screws and maybe AirTag PCB removal is just a somewhat tricky target but in general it seems that taking things apart, non-destructively is actually a non-trivial part of a hardware hackers skillset, as was evident from the various sources all having some comment about breaking a thing or two along the way....except for one [Canadian hacker](https://github.com/colinoflynn/airtag-re), such clean work.
 
@@ -32,9 +32,8 @@ My approach largely consisted of a utility knife, the smallest flathead tip in t
 
 ![tag-5](/images/tag-5.jpg)
 
-ah...too bad. surely a chip [manufactured in 2025](https://docs.nordicsemi.com/r/bundle/ps_nrf52832/page/ordering_info.html)...
+ah...too bad. surely a chip [manufactured in 2025](https://docs.nordicsemi.com/r/bundle/ps_nrf52832/page/ordering_info.html) wouldn't still be [a vulnerable version](https://nrfconnectdocs.nordicsemi.com/pdf/IN/in_133_v2.0.pdf)...
 
-
-[![ohmyclaude](/images/uptoandincluding.png)](https://nrfconnectdocs.nordicsemi.com/pdf/IN/in_133_v2.0.pdf)
+[![ohmyclaude](/images/uptoandincluding.png)]
 
 this could be fun...
