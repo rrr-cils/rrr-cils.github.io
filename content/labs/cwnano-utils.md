@@ -6,13 +6,9 @@ description: "A toolkit for solving Rhme2 fault injection and side channel analy
 ---
 
 
-Many safeguard trips, make some mistakes, and CAPS LOCK instructions (berations...is that a word? beratements?) later...and cwnano-utils exists. But maybe it shouldn't. It is an absolute abomination that no one should ever study or use. So I decline to provide the many token slop as it has net negative value on its own and I would not want to put that out there without context.
+Many safeguard trips, make some mistakes, and CAPS LOCK instructions (berations...is that a word? beratements?) later...and cwnano-utils exists. But maybe it shouldn't. The idea was that there are a lot of re-usable ideas and boilerplate that sucks to keep wrestling with so I had claude create a new API that wraps the [ChipWhisperer API](https://github.com/newaetech/chipwhisperer) and provides CLI tools to make it easy to do common things without having to write scripts and switch windows and open various files. What it actually became was a weird mix of the CW API and the various hacky solution scripts from the initial solves.
 
-The idea was that there are a lot of re-usable ideas and boilerplate that sucks to keep wrestling with so I had claude create a new API that wraps the [ChipWhisperer API](https://github.com/newaetech/chipwhisperer) and provides CLI tools to make it easy to do common things without having to write scripts. I also had it create 'recipe' docs that outline a methodology/process and how that maps to the tooling and its features. What it actually became was a weird mix of the various solution scripts we'd cooked up during the initial solves and the cw API.
-
-Overall, not successful.
-
-However, to arrive that that non-success state...I had to learn a lot. I'll attempt to summarize.
+Overall, not successful. However, to arrive at that non-success state...I had to learn a lot. I'll attempt to summarize.
 
 
 ### The Basic ATMega328p <--> Nano Breadboard Setup
