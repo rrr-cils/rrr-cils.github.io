@@ -1,6 +1,6 @@
 ---
 title: "Na NOOoooo!!!"
-date: 2026-12-09T15:44:56-04:00
+date: 2026-11-28
 draft: false
 description: "STM32 Chip is dead, long live ATMega328p"
 ---
