@@ -34,6 +34,6 @@ My approach largely consisted of a utility knife, the smallest flathead tip in t
 
 ah...too bad. surely a chip [manufactured in 2025](https://docs.nordicsemi.com/r/bundle/ps_nrf52832/page/ordering_info.html) wouldn't still be [a vulnerable version](https://nrfconnectdocs.nordicsemi.com/pdf/IN/in_133_v2.0.pdf)...
 
-[![ohmyclaude](/images/uptoandincluding.png)]
+![ohmyclaude](/images/uptoandincluding.png)
 
 this could be fun...
