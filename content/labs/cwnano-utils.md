@@ -30,17 +30,7 @@ However, to arrive that that non-success state...I had to learn a lot. I'll atte
 
 I ran this all at 3.3V and 150mA and also added a 10kΩ pull-up resistor on the 328p's RESET pin to keep things stable.
 
-```
-This works under the following conditions:
-* 23° climate controlled room
-* ~40m ASL
-* 20cm and 10cm jumper wires
-* waxing gibbous moon (maybe?)
-
-...and whatever other variables might matter. Still figuring it out.
-
 There were some sanity checks I performed first in an overly complicated buspirate ICSP way (hello buspirate world) to make sure it would be possible to glitch this chip at all (brown out detection and other configs specified in the fuse bytes).
-```
 
 
 For fault injection challenges, I had the most success with a 100Ω resistor in series with the PSU, and for side channel analysis tasks I replaced this with a 10Ω shunt resistor.
