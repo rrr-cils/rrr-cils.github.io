@@ -20,8 +20,9 @@ Long story short, it turns out to be a modified version of the mass storage devi
 Feeling festive (it was just after halloween), and not feeling like a software dev (I'm not) my next move was to vibe code a spooky version of this Mass Storage Iron based on the SDK code:
 
 ![scaredy cat](/images/iron-spooky-cat.jpg)
+
 ![scaredy cat gif](/images/iron-cat.gif)
+
 ![jack-o-lantern gif](/images/iron-jack-o-lantern.gif)
 
 Hacky vibe code [here](https://github.com/rrr-cils/Mass-Storage-Iron)
-
