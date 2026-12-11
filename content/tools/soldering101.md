@@ -72,7 +72,6 @@ The Nano grows some header pins. This went smoothly, I actually enjoyed the proc
 ![](/images/5_0.jpg)
 ![](/images/5_1.jpg)
 ![](/images/5_2.jpg)
-![](/images/5_3.jpg)
 {{< /gallery >}}
 
 
