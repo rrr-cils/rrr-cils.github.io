@@ -1,0 +1,4 @@
+{{- /* Directory path of a page or section, e.g. "projects/airtag" ("" at top level). */ -}}
+{{- $d := "" -}}
+{{- with .CurrentSection }}{{ if not .IsHome }}{{ $d = strings.Trim .RelPermalink "/" }}{{ end }}{{ end -}}
+{{- return $d -}}

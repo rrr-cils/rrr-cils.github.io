@@ -1,4 +1,4 @@
-{{- /* `tree`-style sidebar: top-level pages (about.txt), then each section with its posts, newest first. */ -}}
+{{- /* `tree`-style sidebar: top-level pages (about.txt), then each section (recursing into subdirs) with its posts, newest first. */ -}}
 {{- $cur := . -}}
 {{- $top := where site.RegularPages "Section" "" -}}
 {{- $secs := sort site.Sections "Section" -}}
@@ -11,13 +11,8 @@
 {{- end }}
 {{- range $secs }}
   {{- $i = add $i 1 }}
-  {{- $last := eq $i $n }}
-<div class="l"><span class="t">{{ if $last }}└── {{ else }}├── {{ end }}</span><a href="{{ .RelPermalink }}" class="d{{ if eq .RelPermalink $cur.RelPermalink }} cur{{ end }}">{{ .Section }}/</a></div>
-  {{- $ps := .RegularPages.ByDate.Reverse }}
-  {{- range $j, $p := $ps }}
-<div class="l"><span class="t">{{ if $last }}&nbsp;&nbsp;&nbsp;&nbsp;{{ else }}│&nbsp;&nbsp;&nbsp;{{ end }}{{ if eq (add $j 1) (len $ps) }}└── {{ else }}├── {{ end }}</span><a href="{{ $p.RelPermalink }}"{{ if eq $p.RelPermalink $cur.RelPermalink }} class="cur"{{ end }}>{{ partial "fname.html" $p }}</a></div>
-  {{- end }}
+{{ partial "treedir.html" (dict "s" . "pre" "" "last" (eq $i $n) "cur" $cur) }}
 {{- end }}
-{{- $files := len $top -}}
-{{- range $secs }}{{ $files = add $files (len .RegularPages) }}{{ end }}
-<div class="l sum"><br>{{ len $secs }} director{{ if eq (len $secs) 1 }}y{{ else }}ies{{ end }}, {{ $files }} file{{ if ne $files 1 }}s{{ end }}</div>
+{{- $dirs := len (where site.Pages "Kind" "section") -}}
+{{- $files := len site.RegularPages -}}
+<div class="l sum"><br>{{ $dirs }} director{{ if eq $dirs 1 }}y{{ else }}ies{{ end }}, {{ $files }} file{{ if ne $files 1 }}s{{ end }}</div>

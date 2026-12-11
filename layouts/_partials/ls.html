@@ -1,8 +1,11 @@
-{{- /* Two-line listing: title, then dim date (· dir/ when listing across sections). Args: pages, withDir */ -}}
+{{- /* Two-line listing: title, then dim date (· dir/ when listing across sections). Args: pages, withDir, dirs (optional subsections, listed first) */ -}}
 <div class="ls">
+{{- range .dirs }}
+<div class="e"><a href="{{ .RelPermalink }}">{{ path.Base .RelPermalink }}/</a><div class="m">{{ $n := len .RegularPagesRecursive }}{{ $n }} file{{ if ne $n 1 }}s{{ end }}</div></div>
+{{- end }}
 {{- range .pages }}
-<div class="e"><a href="{{ .RelPermalink }}">{{ .Title }}</a><div class="m">{{ .Date.Format "2006-01-02" }}{{ if $.withDir }} · {{ .Section }}/{{ end }}</div></div>
-{{- else }}
-<p class="dim">(empty)</p>
+<div class="e"><a href="{{ .RelPermalink }}">{{ .Title }}</a><div class="m">{{ .Date.Format "2006-01-02" }}{{ if $.withDir }} · {{ partial "dirpath.html" . }}/{{ end }}</div></div>
+{{- else }}{{ if not .dirs }}
+<p class="dim">(empty)</p>{{ end }}
 {{- end }}
 </div>

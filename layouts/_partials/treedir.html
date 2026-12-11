@@ -1,0 +1,16 @@
+{{- /* One directory in the tree, recursive: subdirs first, then posts newest first. Args: s (section), pre (indent so far), last, cur */ -}}
+{{- $s := .s -}}{{- $cur := .cur -}}
+<div class="l"><span class="t">{{ .pre | safeHTML }}{{ if .last }}└── {{ else }}├── {{ end }}</span><a href="{{ $s.RelPermalink }}" class="d{{ if eq $s.RelPermalink $cur.RelPermalink }} cur{{ end }}">{{ path.Base $s.RelPermalink }}/</a></div>
+{{- $pre := printf "%s%s" .pre (cond .last "&nbsp;&nbsp;&nbsp;&nbsp;" "│&nbsp;&nbsp;&nbsp;") -}}
+{{- $subs := sort $s.Sections "RelPermalink" -}}
+{{- $ps := $s.RegularPages.ByDate.Reverse -}}
+{{- $n := add (len $subs) (len $ps) -}}
+{{- $i := 0 -}}
+{{- range $subs }}
+  {{- $i = add $i 1 }}
+{{ partial "treedir.html" (dict "s" . "pre" $pre "last" (eq $i $n) "cur" $cur) }}
+{{- end }}
+{{- range $ps }}
+  {{- $i = add $i 1 }}
+<div class="l"><span class="t">{{ $pre | safeHTML }}{{ if eq $i $n }}└── {{ else }}├── {{ end }}</span><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $cur.RelPermalink }} class="cur"{{ end }}>{{ partial "fname.html" . }}</a></div>
+{{- end }}
