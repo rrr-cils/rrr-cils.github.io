@@ -102,3 +102,4 @@ article pre { background: var(--side) !important; border-left: 3px solid var(--b
   header .hcmd { font-size: .95em; }
   header .gh span, header .gh { font-size: 0; } header .gh svg { width: 24px; height: 24px; }
 }
+nav .sum { color: var(--dim); }
