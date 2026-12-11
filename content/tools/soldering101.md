@@ -76,4 +76,4 @@ The Nano grows some header pins. This went smoothly, I actually enjoyed the proc
 {{< /gallery >}}
 
 
-This kind of tinkering is actually quite enjoyable and I feel ready to take on my [first soldering boss fight](https://github.com/newaetech/chipshouter-picoemp)
+This kind of tinkering is actually quite enjoyable and I feel ready for my first soldering [boss fight](https://github.com/newaetech/chipshouter-picoemp)
