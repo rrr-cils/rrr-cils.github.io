@@ -43,7 +43,7 @@ Fiesta:
 Fine tuning:
 * A little of scoping confirmed the logical assumption that the code to glitch is shortly after the user finished inputting the password. This is where the IO4 trigger wiring came into play.
 * Used the trigger pin to arm the glitcher upon sending the last byte of input to target program. The Nano only supports using GPOI4 on a rising edge as a trigger, but that's enough here.
-* Simply kept firing the crowbar glitch at the known good width (5) and swept offsets from the armed glitcher until the flag popped out.
+* Simply kept firing the crowbar glitch at the known good width (5) and swept offsets from the armed glitcher until the flag popped out...pretty consistently around offset ~129800.
 
 Fiasco:
 * Basically...the same thing as fine tuning. There was a little bit of troubleshooting/learning step early on where I kept getting weird output at certain offsets where I could affect some branch that had to do with the response logic, so I started sweeping offsets earlier and earlier to kind of walk the glitch backwards from there to wherever the actual win/lose decision was being made until the flag popped out. 
