@@ -1,7 +1,7 @@
 {{- /* `tree`-style sidebar: top-level pages (about.txt), then each section (recursing into subdirs) with its posts, newest first. */ -}}
 {{- $cur := . -}}
 {{- $top := where site.RegularPages "Section" "" -}}
-{{- $secs := sort site.Sections "Section" -}}
+{{- $secs := partial "nonempty.html" site.Sections -}}
 {{- $n := add (len $top) (len $secs) -}}
 {{- $i := 0 -}}
 <div class="l"><a href="{{ "/" | relURL }}" class="d{{ if .IsHome }} cur{{ end }}">~/</a></div>
@@ -13,6 +13,7 @@
   {{- $i = add $i 1 }}
 {{ partial "treedir.html" (dict "s" . "pre" "" "last" (eq $i $n) "cur" $cur) }}
 {{- end }}
-{{- $dirs := len (where site.Pages "Kind" "section") -}}
+{{- $dirs := 0 -}}
+{{- range where site.Pages "Kind" "section" }}{{ if .RegularPagesRecursive }}{{ $dirs = add $dirs 1 }}{{ end }}{{ end -}}
 {{- $files := len site.RegularPages -}}
 <div class="l sum"><br>{{ $dirs }} director{{ if eq $dirs 1 }}y{{ else }}ies{{ end }}, {{ $files }} file{{ if ne $files 1 }}s{{ end }}</div>

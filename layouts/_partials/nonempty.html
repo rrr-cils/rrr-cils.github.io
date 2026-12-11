@@ -1,0 +1,4 @@
+{{- /* Sections that hold at least one built post (drafts excluded unless -D), sorted by path. */ -}}
+{{- $out := slice -}}
+{{- range sort . "RelPermalink" }}{{ if .RegularPagesRecursive }}{{ $out = $out | append . }}{{ end }}{{ end -}}
+{{- return $out -}}

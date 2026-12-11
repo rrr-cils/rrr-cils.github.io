@@ -1,3 +1,3 @@
 {{ define "main" }}
-{{ partial "ls.html" (dict "pages" .RegularPages.ByDate.Reverse "withDir" false "dirs" (sort .Sections "RelPermalink")) }}
+{{ partial "ls.html" (dict "pages" .RegularPages.ByDate.Reverse "withDir" false "dirs" (partial "nonempty.html" .Sections)) }}
 {{ end }}

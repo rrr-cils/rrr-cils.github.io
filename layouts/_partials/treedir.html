@@ -2,7 +2,7 @@
 {{- $s := .s -}}{{- $cur := .cur -}}
 <div class="l"><span class="t">{{ .pre | safeHTML }}{{ if .last }}└── {{ else }}├── {{ end }}</span><a href="{{ $s.RelPermalink }}" class="d{{ if eq $s.RelPermalink $cur.RelPermalink }} cur{{ end }}">{{ path.Base $s.RelPermalink }}/</a></div>
 {{- $pre := printf "%s%s" .pre (cond .last "&nbsp;&nbsp;&nbsp;&nbsp;" "│&nbsp;&nbsp;&nbsp;") -}}
-{{- $subs := sort $s.Sections "RelPermalink" -}}
+{{- $subs := partial "nonempty.html" $s.Sections -}}
 {{- $ps := $s.RegularPages.ByDate.Reverse -}}
 {{- $n := add (len $subs) (len $ps) -}}
 {{- $i := 0 -}}
