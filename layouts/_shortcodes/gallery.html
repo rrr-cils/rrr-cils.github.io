@@ -1,0 +1,7 @@
+{{- /* Thumbnail grid; each thumbnail links to the full image.
+Usage: put markdown image lines between {{< gallery >}} and {{< /gallery >}}. */ -}}
+<div class="gallery">
+{{- range findRESubmatch `!\[([^\]]*)\]\(([^)\s]+)\)` .Inner }}
+  <a href="{{ index . 2 }}"><img src="{{ index . 2 }}" alt="{{ index . 1 }}" loading="lazy"></a>
+{{- end }}
+</div>

@@ -71,6 +71,9 @@ article h3, article h4 { font-family: var(--term); color: var(--path); margin: 1
 article a { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
 article a:hover { text-decoration-color: var(--accent); }
 article img { max-width: 100%; height: auto; border-radius: 4px; }
+article .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin: 1em 0; }
+article .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+article .gallery a:hover img { outline: 2px solid var(--accent); }
 article blockquote { margin: 1em 0; padding: 0 16px; border-left: 3px solid var(--rule); color: var(--file); }
 article hr { border: 0; border-top: 1px dashed var(--rule); margin: 2em 0; }
 article table { border-collapse: collapse; font-size: .9em; }
