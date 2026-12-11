@@ -1,5 +1,5 @@
 ---
-title: "Na NOOoooo!!! - performing a targetboardectomy"
+title: "Na NOOoooo!!! - performing a targetboardectomy on the ChipWhisperer-Nano"
 date: 2026-11-28
 draft: false
 description: "STM32 Chip is dead, long live ATMega328p"
