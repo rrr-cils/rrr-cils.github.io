@@ -1,9 +1,9 @@
 {{- $path := "~" -}}
 {{- $cmd := "" -}}
 {{- if .IsHome -}}
-  {{- $cmd = "tree -t" -}}
+  {{- $cmd = "tree" -}}
 {{- else if eq .Kind "section" -}}
-  {{- $path = printf "~/%s" .Section -}}{{- $cmd = "tree -t" -}}
+  {{- $path = printf "~/%s" .Section -}}{{- $cmd = "tree" -}}
 {{- else if .IsPage -}}
   {{- with .Section }}{{ $path = printf "~/%s" . }}{{ end -}}
   {{- $cmd = printf "cat %s" (partial "fname.html" .) -}}
