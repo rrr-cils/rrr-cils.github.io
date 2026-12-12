@@ -11,7 +11,6 @@ I have an AirTag and a desire to tinker with/RE hardware.
 
 In the course of studying voltage fault injections and hardware hacking in general, I came across a youtube video that talked about doing exactly that on [AirTags](https://youtu.be/_E0PWQvW-14). Neat...but it's from 2021, so I'm sure that the AirTag that I purchased in 2026 is newer than the A2187 version everyone was talking about...
 
-
 ![a2187](/images/a2187.jpg)
 
 Interesting!
@@ -23,11 +22,12 @@ It was neat to see the various approaches people took, and I ended up doing my o
 My approach largely consisted of a utility knife, the smallest flathead tip in the [ifixit tool kit](https://www.ifixit.com/en-ca/products/pro-tech-toolkit), and the (black knight) [halberd spudger](https://www.ifixit.com/en-ca/products/halberd-spudger) from said toolkit. That thing is sweet!
 
 
+{{<gallery >}}
 ![tag-1](/images/tag-1.jpg)
 ![tag-2](/images/tag-2.jpg)
 ![tag-3](/images/tag-3.jpg)
 ![tag-4](/images/tag-4.jpg)
-
+{{</gallery>}}
 ...
 
 ![tag-5](/images/tag-5.jpg)

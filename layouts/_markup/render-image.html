@@ -1,0 +1,18 @@
+{{- /* Markdown images. Optional size in the URL fragment:
+  ![alt](pic.jpg#50)    -> 50% of the column width
+  ![alt](pic.jpg#300px) -> 300px wide
+*/ -}}
+{{- $src := .Destination -}}
+{{- $style := "" -}}
+{{- with (urls.Parse .Destination).Fragment -}}
+  {{- if findRE `^\d+$` . -}}
+    {{- $style = printf "width:%s%%" . -}}
+  {{- else if findRE `^\d+px$` . -}}
+    {{- $style = printf "width:%s" . -}}
+  {{- end -}}
+  {{- if $style -}}{{- $src = strings.TrimSuffix (printf "#%s" .) $src -}}{{- end -}}
+{{- end -}}
+<img src="{{ $src }}" alt="{{ .PlainText }}"
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- with $style }} style="{{ . | safeCSS }}"{{ end }}>
+{{- /**/ -}}

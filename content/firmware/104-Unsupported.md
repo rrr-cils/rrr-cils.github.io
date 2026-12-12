@@ -19,18 +19,14 @@ A bit of googling, and the path was clear, so I set out to make this hardware sw
 
 Many years later, an Atten ST-862D arrives in the mail...an essential piece of kit for the aspiring hardware hacker, as I understand it. I instantly knew what my hello hot air and [gecko](/firmware/xgecko76/) world would look like:
 
-
+{{< gallery >}}
 ![atten](/images/dv6-atten.jpg)
 
 ![chip](/images/dv6-flash-removed.jpg)
 
 ![gecko](/images/dv6-chip-in-t76.jpg)
 
-![oops](/images/dv6-mystery-byte.png)
-
-well, that's weird...
-
-anyway...
+{{< /gallery >}}
 
 ![bastards](/images/dv6-ghidra-5.png)
 
