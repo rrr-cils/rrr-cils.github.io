@@ -12,7 +12,7 @@ For the beginner, approaching the hardware world presents many barriers. These i
 * Applying the tools and knowledge to a physical thing in front of you
 * Accepting the ludicrous speeds, outrageous temperatures, archaic interfaces, and weird corners of the internet you find where only 3 other people in the world are talking about a given thing
 
-Each one of these could be an entire series of posts, but this site is more biographical than tutorialal. So we can skip all the many hours I spent digging into each one of these rabbit holes. All those talks you see about how it's a misconception that there is a high barrier to entry for IoT hacking etc...I think these people have forgotten how overwhelming, abstract, deep, and multifaceted the very first view into this world can be. It seems to me that either many of these things came naturally to them, or they've spent so long building up all the necessary context that they now see a simple whole and a 'hey look how easy this 20 second task is' demonstration, while trivial to them, can be absolutely unapproachable as you sit there with a breadboard on your desk and try to make sense of the rows and columns and the groove in the middle and what it all means to some tiny mulitcolor thing that...is just one microstep on your way to helloing this world. Oh, you don't have a breadboard yet? Add it to the shopping list. Don't forget a multimeter, the right one of course...cause all these specs make sense and it's easy to know ahead of time what you'll require for the tasks ahead of you. I could go on, but I won't...so...
+We'll skip the many hours I spent digging into each one of these rabbit holes. Along the way, I kept seeing talks from hardware hackers stating that it's a misconception that there is a high barrier to entry for IoT hacking etc...I think these people have forgotten how overwhelming, abstract, deep, and multifaceted the first views into this world can be. It seems to me that these things came naturally to them, and/or they've spent so long building up all the necessary context that they now see a simple whole.
 
 In my gear/tool research I started binge watching [repair tech channels on youtube](https://www.youtube.com/@nanofixca) and it was really cool and very educational. But, as smooth as that tech was at performing electronics surgery, I knew that the reality for me would start off a little rougher than that.
 
@@ -67,7 +67,8 @@ The Nano grows some header pins. This went smoothly, I actually enjoyed the proc
 
 ### SMD (+100 XP)
 
-0805, 0603, 0402, and even QFP48. Tinning one pad to tack one side down, tinning both pads and using the hot air, drag soldering, I added some tricks to my bag.
+0805, 0603, 0402, and even QFP48. Tinning one pad to tack one side down, tinning both pads and using hot air, drag soldering, I added some tricks to my bag.
+
 {{< gallery >}}
 ![](/images/5_0.jpg)
 ![](/images/5_1.jpg)
