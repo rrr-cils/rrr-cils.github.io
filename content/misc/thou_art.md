@@ -13,7 +13,9 @@ I saw a teardown for a device, a microscope camera, that someone had tinkered wi
 ![](/images/01_camera.jpg)
 {{</gallery>}}
 
-I grabbed the vendor's firmware update file, a simple update.bin, that didn't look like anything in particular but I noticed that it ended with many 0x5a bytes. I tested the idea that it was a single-byte XOR and indeed it was. I poked around a little bit but this is really more about learning the hardware side of things, so I hooked up a BusPirate with some pins in the probe cables just loosely sitting through the holes. Maybe not the best approach, but it worked. I wanted to take the least risky/destructive approach possible. I set up BusPirate in bridge mode and found myself at a login prompt already, so I power-cycled to try to get a shell before the Linux stuff happened but U-Boot was uncooperative:
+I grabbed the vendor's firmware update file, a simple update.bin, that didn't look like anything in particular but I noticed that it ended with many 0x5a bytes. I tested the idea that it was a single-byte XOR and indeed it was. I poked around a little bit but this is really more about learning the hardware side of things, so I hooked up a BusPirate with some pins in the probe cables just loosely sitting through the holes. Maybe not the best approach, but it worked. I wanted to take the least risky/destructive approach possible. 
+
+I set up BusPirate in bridge mode and found myself at a login prompt already, so I power-cycled to try to get a shell before the Linux stuff happened but U-Boot was uncooperative:
 
 ```
 Hit any key to stop autoboot:  0
