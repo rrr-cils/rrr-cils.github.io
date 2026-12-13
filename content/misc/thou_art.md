@@ -6,7 +6,7 @@ description: "Extracting a uImage over UART, the overly complicated way"
 ---
 
 
-Somebody posted a teardown for a device, a microscope camera, that they'd tinkered with over UART. It was the very same one that I had on the microscope in front of me. It seemed like fun and a good learning experience, so it began.
+I saw a teardown for a device, a microscope camera, that someone had tinkered with over UART. It was the very same camera that I had on the microscope in front of me. It seemed like fun and a good learning experience, so it began:
 
 {{<gallery>}}
 ![](/images/00_camera.jpg)
