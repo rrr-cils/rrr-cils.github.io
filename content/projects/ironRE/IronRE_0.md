@@ -26,7 +26,7 @@ Ignoring the silkscreen answer key, I approched these pads as though they were u
 ![](/images/06_swdprobe.jpg)
 {{</gallery>}}
 
-With the [probes](https://sensepeek.com/product/pcbite-kit-with-4x-sq10-probes-and-test-wires/) in place, it was [BusPirate](https://docs.buspirate.com/docs/overview/hardware/) time to untangle the mysteries of these pads.
+With the [probes](https://sensepeek.com/product/pcbite-kit-with-4x-sq10-probes-and-test-wires/) in place, it was [BusPirate](https://docs.buspirate.com/docs/overview/hardware/) time to untangle the mysteries of these pads (and learn to use BusPirate some more)
 
 
 ```
