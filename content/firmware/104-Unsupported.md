@@ -21,11 +21,9 @@ Many years later, an Atten ST-862D arrives in the mail...an essential piece of k
 
 {{< gallery >}}
 ![atten](/images/dv6-atten.jpg)
-
+![chip](/images/dv6-chip.jpg)
 ![chip](/images/dv6-flash-removed.jpg)
-
 ![gecko](/images/dv6-chip-in-t76.jpg)
-
 {{< /gallery >}}
 
 ![bastards](/images/dv6-ghidra-5.png)
