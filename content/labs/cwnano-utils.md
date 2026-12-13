@@ -25,7 +25,7 @@ Overall, not successful. However, to arrive at that non-success state...I had to
 
 ![go to bread](/images/phone-bench-setup.jpg)
 
-I ran this all at 3.3V and 150mA and also added a 10kΩ pull-up resistor on the 328p's RESET pin to keep things stable. I removed the 328p from its UNO board to isolate/control as many variables as possible, and consequently the XGecko was put to good use as a convenient way to flash new challenges.
+I ran the PSU at at 3.3V and 150mA and also added a 10kΩ pull-up resistor on the 328p's RESET pin to keep things stable. I removed the 328p from its UNO board to isolate/control as many variables as possible, and consequently the XGecko was put to good use as a convenient way to flash new challenges.
 
 There were some sanity checks I performed first in an overly complicated [buspirate](https://buspirate.com/) ICSP way (hello buspirate world) to make sure it would be possible to glitch this chip at all (e.g., check the brown out detection and clock-source config from the fuse bytes).
 
