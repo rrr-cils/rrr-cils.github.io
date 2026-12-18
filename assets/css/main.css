@@ -64,7 +64,7 @@ main { padding: 20px 32px; overflow-y: auto; }
 .ls .e .m { color: var(--dim); font-size: .85em; margin-top: 2px; }
 
 /* post */
-article { font-family: var(--prose); font-size: 18px; line-height: 1.65; max-width: 44em; }
+article { font-family: var(--prose); font-size: 18px; line-height: 1.65; max-width: 58em; }
 article h2 { font-family: var(--term); font-size: 1.3em; color: var(--text); margin: 0 0 4px; line-height: 1.2; }
 article .meta { font-family: var(--term); color: var(--dim); font-size: .9em; margin-bottom: 12px; }
 article h3, article h4 { font-family: var(--term); color: var(--path); margin: 1.6em 0 .4em; line-height: 1.25; }
@@ -84,7 +84,7 @@ article :not(pre) > code { background: var(--side); padding: 1px 5px; border-rad
 article pre { background: var(--side) !important; border-left: 3px solid var(--bar); padding: 12px 16px; line-height: 1.5; overflow-x: auto; }
 
 /* plain text pages (about.txt) */
-.txt-file { white-space: normal; max-width: 44em; }
+.txt-file { white-space: normal; max-width: 58em; }
 .txt-file p { margin: 0 0 1em; }
 
 /* code highlighting (Hugo chroma classes), same blues */
