@@ -35,7 +35,7 @@ Of course, I knew this already:
 
 ![tag-5](/images/tag-5.jpg)
 
-This was my final exam on voltage fault injection, and despite the kind RHme2 authors hyping me up claiming `y0U_m4ster3d_FI!` upon [solving Fiasco](/labs/cwnano-utils/), I needed to achieve this on a real world target.
+This was my final exam on voltage fault injection 101, and despite the kind RHme2 authors hyping me up claiming `y0U_m4ster3d_FI!` upon [solving Fiasco](/labs/cwnano-utils/), I needed to achieve this on a real world target.
 
 Luckily for me, those before me had dropped a ladder down behind them:
 
