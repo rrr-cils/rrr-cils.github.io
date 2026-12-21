@@ -5,7 +5,7 @@ draft: false
 description: ""
 ---
 
-So, turning the [iron into a mass storage device](/firmware/firmware_sharpens_iron) due to the lack of firmware validation was a clever move that enabled us to read the firmware, bootloader, configuration...but I was looking for a clever move of my own and one that was more hardware-focused approach. Heading into this I knew that the Iron had [SWD pads](/ironRE/ironRE_0) and we could talk to it and read some stuff:
+So, turning the [iron into a mass storage device](/firmware/firmware_sharpens_iron) due to the lack of firmware validation was a clever move that enabled us to read the firmware, bootloader, configuration...but I was looking for a clever move of my own and one that was more hardware-focused in its approach. Heading into this I knew that the Iron had [SWD pads](/ironRE/ironRE_0) and we could talk to it and read some stuff:
 
 ```
   > mdw 0xe0042000
