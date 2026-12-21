@@ -23,8 +23,8 @@ This [chip](/images/02_chip.jpg) is configured with its L1 (RDP1) protection and
 So...
 
 1. Connect under reset to debug as soon as possible and catch the early boot sequence
-2. Step through watching the registers to identify some instruction sequence that is performing a copy in a way we can use (register-based address)
-3. Re-use that read gadget with addresses of our choosing.
+2. Step through watching the registers to identify some instruction sequence that is reading from memory in a way we can use (register-based address)
+3. Re-use that read gadget with addresses of our choosing
 
 After a bit of single-stepping, we see:
 
