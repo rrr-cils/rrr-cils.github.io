@@ -39,7 +39,7 @@ Several minutes later I had all the interesting bits I wanted.
 
 Along the way, and afterwards I became aware of faster gadgets and [other approaches](https://a1exdandy.me/slides/offzone2023-gigavulnerability.pdf). I guess that's more learning for another day and a harder target.
 
-To finish up with this one, this chip did not prevent code from executing from SRAM, so I tried out the reader shellcode stub:
+To finish up with this one, this chip did not prevent code from executing from SRAM, so I tried out the reader shellcode stub approach:
 
 ```
    0:	6803      	ldr	r3, [r0, #0]
