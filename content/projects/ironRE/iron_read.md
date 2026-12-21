@@ -5,7 +5,11 @@ draft: false
 description: ""
 ---
 
-So, turning the [iron into a mass storage device](/firmware/firmware_sharpens_iron) due to the lack of firmware validation was a clever move that enabled us to read the firmware, bootloader, configuration...but I was looking for a clever move of my own and one that was more hardware-focused in its approach. Heading into this I knew that the Iron had [SWD pads](/ironRE/ironRE_0) and I could talk to it and read some stuff:
+So, turning the [iron into a mass storage device](/firmware/firmware_sharpens_iron) due to the lack of firmware validation was a clever move that enabled us to read the firmware, bootloader, configuration...but I was looking for a more hardware-focused approach. Turns out, there are [many](https://a1exdandy.me/slides/offzone2023-gigavulnerability.pdf).
+
+Heading into this I knew that the Iron had [SWD pads](/ironRE/ironRE_0) and I could talk to it and read some stuff:
+
+![](/images/iliketoprobeitprobeit.jpg)
 
 ```
   > mdw 0xe0042000
@@ -20,7 +24,7 @@ but...not the main flash:
 
 This [chip](/images/02_chip.jpg) is configured with its L1 (RDP1) protection and downgrading to L0 triggers a mass erase. However, we are allowed to r/w registers...including PC.
 
-So...
+So...basically the gadget idea from the slides linked above.
 
 1. Connect under reset to debug as soon as possible and catch the early boot sequence
 2. Step through watching the registers to identify some instruction sequence that is reading from memory in a way we can use (register-based address)
@@ -37,7 +41,7 @@ pc=0x08003302  r0=0x00000400      // after stepping once, r0 is now seemingly de
 
 Several minutes later I had all the interesting bits I wanted.
 
-Along the way, and afterwards I became aware of faster gadgets and [other approaches](https://a1exdandy.me/slides/offzone2023-gigavulnerability.pdf). I guess that's more learning for another day and a harder target.
+Along the way, and afterwards I became aware of faster gadgets and [other approaches]
 
 To finish up with this one, this chip did not prevent code from executing from SRAM, so I tried out the reader shellcode stub approach:
 
@@ -52,4 +56,4 @@ To finish up with this one, this chip did not prevent code from executing from S
    e:	be00      	bkpt	0x0000
 ```
 
-quite fast and good.
+quite fast and good. Another set of tools in the toolbox.
