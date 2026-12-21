@@ -41,9 +41,7 @@ pc=0x08003302  r0=0x00000400      // after stepping once, r0 is now seemingly de
 
 Several minutes later I had all the interesting bits I wanted.
 
-Along the way, and afterwards I became aware of faster gadgets and [other approaches]
-
-To finish up with this one, this chip did not prevent code from executing from SRAM, so I tried out the reader shellcode stub approach:
+To finish up with this one, this chip did not prevent code from executing from SRAM, so I tried out the reader shellcode stub approach too:
 
 ```
    0:	6803      	ldr	r3, [r0, #0]
