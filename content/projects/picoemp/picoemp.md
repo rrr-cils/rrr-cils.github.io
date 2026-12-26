@@ -9,7 +9,7 @@ After a little more [soldering practice](/tools/soldering101), I felt ready to e
 
 ![](/images/not_listening.png)
 
-No, not that question. What a ridiculous question. The question is...can I successfully inject an ELECTROMAGNETIC fault into a real chip AFTER successfully assembling it?
+No, not [that question](https://www.youtube.com/watch?v=nB5arJi-tVE&lc=Ugzcuem0vpezIg8iAul4AaABAg). What a ridiculous question. The question is...can I successfully inject an ELECTROMAGNETIC fault into a real chip AFTER successfully assembling it?
 
 *Step 0: Build*
 
