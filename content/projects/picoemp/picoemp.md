@@ -54,11 +54,10 @@ It works...so I keep clicking that PULSE button...different angles, different sp
 
 *Step 3: Win Again*
 
-But...why did I need the angle? I think the chip's package is perhaps a bit too thick and angling it more on its side essentially took advantage of the exposed leads?
-
+But...why did I need the angle? 
 {{<gallery>}}
 ![](/images/19-emp.png)
 ![](/images/20-emp.jpg)
 {{</gallery>}}
 
-SUCCESSFUL EMFI!! 🥳
+Maybe the chip's package is perhaps a bit too thick and angling it more on its side essentially took advantage of the exposed leads? In any case, SUCCESSFUL EMFI!! 🥳
