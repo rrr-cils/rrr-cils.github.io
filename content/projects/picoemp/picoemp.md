@@ -60,4 +60,4 @@ But...why did I need the angle?
 ![](/images/20-emp.jpg)
 {{</gallery>}}
 
-Maybe the chip's package is perhaps a bit too thick and angling it more on its side essentially took advantage of the exposed leads? In any case, SUCCESSFUL EMFI!! 🥳
+Maybe the chip's package is a bit too thick and angling it more on its side essentially took advantage of the exposed leads? In any case, SUCCESSFUL EMFI!! 🥳
