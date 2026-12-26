@@ -18,3 +18,11 @@ enableRobotsTXT = true
   section = ["html", "rss"]
 
 [taxonomies]               # no tags/categories; the directory is the category
+
+# static/images is also visible as assets, so the gallery can make thumbnails
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static/images"
+  target = "assets/images"

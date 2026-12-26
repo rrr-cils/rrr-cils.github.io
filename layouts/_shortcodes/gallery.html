@@ -1,7 +1,21 @@
 {{- /* Thumbnail grid; each thumbnail links to the full image.
-Usage: put markdown image lines between {{< gallery >}} and {{< /gallery >}}. */ -}}
+Usage: put markdown image lines between {{< gallery >}} and {{< /gallery >}}.
+JPEG/PNG get a 640x480 WebP thumbnail at build time (tiles are 4:3, see main.css);
+anything else, or an image already that small, is used as is. */ -}}
+{{- $page := .Page -}}
 <div class="gallery">
 {{- range findRESubmatch `!\[([^\]]*)\]\(([^)\s]+)\)` .Inner }}
-  <a href="{{ index . 2 }}"><img src="{{ index . 2 }}" alt="{{ index . 1 }}" loading="lazy"></a>
+  {{- $src := index . 2 -}}
+  {{- $thumb := $src -}}
+  {{- $img := or ($page.Resources.Get $src) (resources.Get $src) -}}
+  {{- with $img -}}
+    {{- if in (slice "jpeg" "png") .MediaType.SubType -}}
+      {{- $i := .Filter images.AutoOrient -}}
+      {{- if and (gt $i.Width 640) (gt $i.Height 480) -}}
+        {{- $thumb = ($i.Fill "640x480 Center webp q80").RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end }}
+  <a href="{{ $src }}"><img src="{{ $thumb }}" alt="{{ index . 1 }}" loading="lazy"></a>
 {{- end }}
 </div>
